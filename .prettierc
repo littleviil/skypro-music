@@ -1,0 +1,7 @@
+{
+    "semi": true,
+    "singleQuoate": true,
+    "trailingComma": "all",
+    "printWidth": 80,
+    "tabWidth": 2
+}
